@@ -1,19 +1,20 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Harshil Maru: Computer Engineering at GTU, working on AI, computer vision, robotics and space tech" width="100%">
+  <img src="./assets/banner.svg" alt="Hi, I'm Harshil. I build things that see, think and move. Computer Engineering student at GTU, into AI/ML, computer vision, robotics, drones and space tech." width="100%">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshil-maru/"><img src="https://img.shields.io/badge/LinkedIn-harshil--maru-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=Harshil-Maru&color=7c3aed&style=flat&label=Profile+views" alt="Profile views">
 </p>
 
-## Hi, I'm Harshil 👋
+## 👋 About me
 
 Computer Engineering student at Gujarat Technological University (GTU). I like building things that mix AI, computer vision and real hardware, and I've led my college tech fest as main coordinator for two editions.
 
-- 🛰️ **Working on:** ORION, an orbital intelligence network for space weather and satellite collision checks (private for now)
-- 👁️ **Into:** computer vision for safety and accessibility
-- 🤖 **Also:** robotics with the college robotics club
+<p align="center">
+  <img src="./assets/now.svg" width="100%" alt="Working on: ORION, an orbital intelligence network for space weather and satellite collision checks (private for now). Into: computer vision for safety and accessibility. Also: robotics with the college robotics club.">
+</p>
+
+<p align="center"><img src="./assets/divider-rocket.svg" width="100%" alt=""></p>
 
 ## 🚀 Featured projects
 
@@ -24,6 +25,8 @@ Computer Engineering student at Gujarat Technological University (GTU). I like b
 | [Sign-Language](https://github.com/Harshil-Maru/Sign-Language) | Real-time sign recognition that speaks the sign aloud in English, Hindi or Gujarati, runs on Raspberry Pi | Python, YOLOv8, pygame |
 | [APTURA](https://github.com/Harshil-Maru/APTURA) | VR walkthrough platform so buyers can tour a home before it's built ([live demo](https://aptura.vercel.app)) | HTML, CSS, JavaScript, model-viewer |
 | [ai-assistant](https://github.com/Harshil-Maru/ai-assistant) | Gemini-powered web assistant for questions, summaries and creative writing ([live demo](https://ai-assistant-beryl-ten.vercel.app)) | Python, Flask, Vercel |
+
+<p align="center"><img src="./assets/divider-gear.svg" width="100%" alt=""></p>
 
 ## 🧰 Tech I use
 
@@ -43,15 +46,8 @@ Computer Engineering student at Gujarat Technological University (GTU). I like b
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
-## 📊 GitHub stats
+<p align="center"><img src="./assets/divider-stars.svg" width="100%" alt=""></p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshil-Maru&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshil-Maru&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
+  <a href="https://www.linkedin.com/in/harshil-maru/"><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by! Always building something. Say hi on LinkedIn."></a>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Harshil-Maru&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
-
----
-<p align="center"><i>Always building something. Say hi on <a href="https://www.linkedin.com/in/harshil-maru/">LinkedIn</a>.</i></p>
